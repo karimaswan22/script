@@ -1,5 +1,5 @@
 (() => {
-  // غيّر هذا المحدد (Selector) إلى العنصر الذي تراقب ظهوره
+  // غيّر هذا المحدد (Selector) إلى  الذي تراقب ظهوره
   const TARGET_SELECTOR = '#face-scan-container'; // مثال: '.camera-modal' أو '[data-face-scan]'
 
   const OVERLAY_ID = 'custom-glass-overlay';
